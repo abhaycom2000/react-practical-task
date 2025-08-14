@@ -42,7 +42,7 @@ const SignUp = ({ onSignUp }) => {
     users.push({ username: form.username, email: form.email, password: form.password });
     localStorage.setItem('users', JSON.stringify(users));
     onSignUp({ username: form.username, email: form.email });
-    navigate('/products');
+    navigate('/');
   };
 
   return (
